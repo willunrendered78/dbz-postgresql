@@ -36,6 +36,45 @@ This project explores relational database design, data integrity, SQL operations
 | planet | VARCHAR(50) | |
 | ki | INTEGER | CHECK (ki >= 0) |
 | is_alive | BOOLEAN | DEFAULT true |
+| planet_id | INTEGER | FOREIGN KEY REFERENCES planets(id) |
+
+## Relational Database Architecture
+
+The DBZ PostgreSQL project now includes four relational tables:
+
+| Table | Responsibility |
+|---|---|
+| characters | Character information and power levels |
+| planets | Planet information |
+| techniques | Combat techniques and KI costs |
+| character_techniques | Many-to-many character and technique relationships |
+
+### Concepts Implemented
+
+- Primary and foreign keys
+- One-to-many relationships
+- Many-to-many relationships
+- Junction tables
+- Composite UNIQUE constraints
+- CHECK constraints
+- Default values
+- Database seeding
+
+### Development Progress
+
+- [x] PostgreSQL and Docker environment
+- [x] Persistent database storage
+- [x] Relational database schema
+- [x] Foreign key relationships
+- [x] Planet seed data
+- [x] One-to-many relationships
+- [x] Many-to-many relationships
+- [ ] Technique seed data
+- [ ] Character relationship data
+- [ ] SQL JOIN queries
+- [ ] Data normalization and migration
+
+This project serves as a practical foundation for Django ORM and backend development.
 
 ## Getting Started
 
@@ -97,6 +136,14 @@ For a fresh database, execute:
 COPY characters (name, race, planet, ki, is_alive)
 FROM '/app/dbz_data.csv'
 DELIMITER ',' CSV HEADER;
+```
+
+### 9. Populate planet data
+
+For a fresh database, execute:
+
+```sql
+\i /app/seed.sql
 ```
 
 ## Example SQL Query
