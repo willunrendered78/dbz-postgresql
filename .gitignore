@@ -1,0 +1,12 @@
+# Database backups
+*_backup.sql
+
+# Credentials
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Classroom dataset
+dog_data.csv

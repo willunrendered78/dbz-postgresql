@@ -1,0 +1,13 @@
+name,race,planet,ki,is_alive
+Goku,Saiyan,Earth,9000,true
+Vegeta,Saiyan,Earth,18000,true
+Piccolo,Namekian,Earth,3500,true
+Gohan,Half-Saiyan,Earth,5000,true
+Krillin,Human,Earth,1770,true
+Raditz,Saiyan,Vegeta,1500,false
+Frieza,Frieza Race,Unknown,530000,true
+Master Roshi,Human,Earth,1330,true
+Yamcha,Human,Earth,1100,true
+Chichi,Human,Earth,1200,true
+Bulma,Human,Earth,1000,true
+Tien,Human-Triclops,Earth,1420,true
